@@ -1,4 +1,6 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=EB+Garamond:ital@0;1&family=Space+Mono&display=swap');
+@import "tailwindcss";
 
 .text-shadow-glow-subtle {
     text-shadow: 0 0 12px rgba(255, 255, 255, 0.419);
