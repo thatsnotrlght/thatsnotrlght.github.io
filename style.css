@@ -466,7 +466,7 @@
 /* image for about me */
 /* Default (Light Mode) */
 .squircle {
-    background-image: url('assets/user-light.png');
+    background-image: url('assets/user-dark.jpg');
     width: 200px !important;
     height: 300px !important;
     border-radius: 12px;
@@ -476,7 +476,7 @@
 
 /* Dark Mode */
 .dark .squircle {
-    background-image: url('assets/user-dark.png');
+    background-image: url('assets/user-dark.jpg');
 }
 
 .section {
